@@ -1,0 +1,4 @@
+node_modules/
+.env
+data/freezes.json
+npm-debug.log*

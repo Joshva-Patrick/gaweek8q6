@@ -1,0 +1,16 @@
+{
+  "name": "quantize-admission-api",
+  "version": "1.0.0",
+  "description": "Two-phase quantized model candidate admission API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
